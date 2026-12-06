@@ -1,0 +1,9 @@
+{
+  "name": "Community Forum + Chat",
+  "short_name": "Community",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EDF1F5",
+  "theme_color": "#0B6E69",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

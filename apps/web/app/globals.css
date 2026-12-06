@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { color-scheme: light; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply min-h-screen font-sans text-ink antialiased;
+    background:
+      radial-gradient(circle at 85% -10%, rgba(13, 148, 136, 0.09), transparent 22rem),
+      linear-gradient(180deg, #f8faf9 0, #f1f4f6 18rem, #edf1f4 100%);
+  }
+  ::selection { background: #bfe5df; color: #16202c; }
+  :focus-visible { outline: 2px solid #0b6e69; outline-offset: 3px; }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-xl bg-teal px-4 py-2.5 text-sm font-semibold text-white shadow-[0_8px_20px_-10px_rgba(8,79,75,0.75)] transition duration-200;
+    @apply hover:-translate-y-px hover:bg-teal-deep hover:shadow-[0_12px_24px_-12px_rgba(8,79,75,0.8)];
+    @apply disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-y-0 disabled:hover:shadow-none;
+  }
+  .btn-ghost { @apply inline-flex items-center justify-center rounded-xl px-3 py-2.5 text-sm font-semibold text-slate2 transition duration-200 hover:bg-mist hover:text-ink disabled:cursor-not-allowed disabled:opacity-50; }
+  .input { @apply w-full rounded-xl border border-line bg-white px-3.5 py-3 text-sm shadow-[0_1px_2px_rgba(22,32,44,0.02)] outline-none transition placeholder:text-slate2/60 focus:border-teal/50 focus:ring-4 focus:ring-teal/10; }
+  .panel { @apply rounded-2xl border border-white/80 bg-white/95 shadow-[0_16px_50px_-30px_rgba(22,32,44,0.35)] backdrop-blur; }
+  .label { @apply mb-1.5 block text-sm font-semibold text-ink; }
+  .surface-divider { @apply border-t border-line/80; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
