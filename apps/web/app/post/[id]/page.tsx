@@ -209,8 +209,8 @@ export default function PostPage({ params }: { params: { id: string } }) {
         <aside className="hidden space-y-4 lg:sticky lg:top-24 lg:block">
           <section className="panel p-5">
             <div className="flex items-center gap-2">
-              <span className="grid h-9 w-9 place-items-center rounded-xl bg-ink font-display font-bold text-white">C</span>
-              <div><p className="font-display font-bold">Commons</p><p className="text-xs text-slate2">A place to share and grow</p></div>
+              <span className="grid h-9 w-9 place-items-center rounded-xl bg-ink font-display font-bold text-white">T</span>
+              <div><p className="font-display font-bold">Threadly</p><p className="text-xs text-slate2">A place to share and grow</p></div>
             </div>
             <p className="mt-4 text-sm leading-6 text-slate2">Long-form discussions and quick conversations, all in one welcoming community.</p>
             <div className="mt-4 grid grid-cols-2 gap-2 border-t border-line/70 pt-4">

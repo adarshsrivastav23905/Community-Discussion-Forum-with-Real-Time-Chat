@@ -38,8 +38,8 @@ export default function Nav() {
     <header className="sticky top-0 z-30 border-b border-line/70 bg-white/85 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-1 px-4 sm:gap-2">
         <Link href="/" className="mr-2 flex items-center gap-2.5 font-display text-lg font-bold text-ink sm:mr-5">
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-ink text-sm text-white shadow-sm">C</span>
-          <span className="hidden sm:inline">Commons</span>
+          <span className="grid h-9 w-9 place-items-center rounded-xl bg-ink text-sm text-white shadow-sm">T</span>
+          <span className="hidden sm:inline">Threadly</span>
         </Link>
         <nav className="flex items-center gap-1" aria-label="Primary navigation">
           {link('/', 'Discussions')}

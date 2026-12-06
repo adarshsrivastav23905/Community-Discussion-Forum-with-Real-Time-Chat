@@ -24,7 +24,7 @@ export default function Register() {
   return (
     <main className="mx-auto grid min-h-[calc(100dvh-4rem)] max-w-5xl items-center gap-8 px-4 py-10 lg:grid-cols-[1fr_26rem]">
       <section className="hidden lg:block">
-        <p className="text-xs font-bold uppercase tracking-[0.18em] text-teal">Join Commons</p>
+        <p className="text-xs font-bold uppercase tracking-[0.18em] text-teal">Join Threadly</p>
         <h1 className="mt-3 max-w-md font-display text-5xl font-bold leading-[1.05] text-ink">Turn ideas into conversations.</h1>
         <p className="mt-5 max-w-md text-base leading-7 text-slate2">Create thoughtful threads, find answers faster, and stay connected with live community chat.</p>
       </section>

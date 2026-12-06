@@ -28,7 +28,7 @@ export default function SettingsPage() {
   if (!ready) return <main className="mx-auto max-w-2xl px-4 py-10 text-slate2">Loading…</main>;
   if (!user) return <main className="mx-auto max-w-2xl px-4 py-10"><div className="panel p-6">Sign in to manage your profile. <Link className="text-teal" href="/login">Sign in</Link></div></main>;
   return <main className="mx-auto max-w-2xl px-4 py-8">
-    <p className="text-xs font-bold uppercase tracking-[0.16em] text-teal">Personalize Commons</p>
+    <p className="text-xs font-bold uppercase tracking-[0.16em] text-teal">Personalize Threadly</p>
     <h1 className="mt-1 font-display text-3xl font-bold">Profile settings</h1>
     <form onSubmit={save} className="panel mt-5 space-y-4 p-5 sm:p-7">
       <label className="block text-sm font-semibold">Display name<input className="input mt-1.5" maxLength={60} value={form.name ?? ''} onChange={(e) => setForm({ ...form, name: e.target.value })} /></label>

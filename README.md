@@ -1,4 +1,4 @@
-# 💬 Commons: Community Discussion Forum with Real-Time Chat
+# 💬 Threadly: Community Discussion Forum with Real-Time Chat
 
 > A full-stack community platform for thoughtful discussions, threaded replies, and real-time conversations, built with Next.js, NestJS, PostgreSQL, Redis, and Socket.IO.
 
@@ -14,7 +14,7 @@ Full-Stack Development | Web Applications | Realtime Systems
 
 ## 📌 Project Overview
 
-**Commons** brings long-form community discussions and quick real-time conversations together in one responsive web application.
+**Threadly** brings long-form community discussions and quick real-time conversations together in one responsive web application.
 
 Members can publish categorized posts, reply in nested threads, vote, save discussions, search across posts and replies, maintain a public profile, and chat in public channels or private direct messages. Moderation tools, live notifications, file uploads, scheduled digests, and health checks support the wider platform.
 
@@ -460,7 +460,7 @@ The toxicity scorer is a demonstration stub, not a production safety classifier.
 
 ## ✅ Results
 
-Commons provides an integrated application for:
+Threadly provides an integrated application for:
 
 - Publishing and discovering categorized community discussions.
 - Maintaining threaded conversations and personal bookmarks.
@@ -565,7 +565,7 @@ The Docker Compose setup runs the web app, API, WebSocket gateway, PostgreSQL, R
 
 ## ⭐ Conclusion
 
-**Commons** combines community publishing, threaded discussion, discovery, and real-time messaging in one full-stack project. Its modular web, API, data, search, and realtime layers provide a foundation that can be extended with stronger moderation, production storage, email delivery, and additional community features.
+**Threadly** combines community publishing, threaded discussion, discovery, and real-time messaging in one full-stack project. Its modular web, API, data, search, and realtime layers provide a foundation that can be extended with stronger moderation, production storage, email delivery, and additional community features.
 
 ```text
 DISCUSS

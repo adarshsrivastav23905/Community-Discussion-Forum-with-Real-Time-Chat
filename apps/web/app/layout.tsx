@@ -10,7 +10,7 @@ const display = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-disp
 const body = IBM_Plex_Sans({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-body', display: 'swap' });
 
 export const metadata: Metadata = {
-  title: 'Commons: discussions and live chat',
+  title: 'Threadly: discussions and live chat',
   description: 'Long-form threads and live chat in one community.',
   manifest: '/manifest.webmanifest',
   icons: { icon: '/icon.svg' },
